@@ -1,0 +1,110 @@
+[
+  {
+    "ID": 1,
+    "Type": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      11
+    ],
+    "CardName": 1693000011,
+    "DescID": 1693000012
+  },
+  {
+    "ID": 2,
+    "Type": 2,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      9
+    ],
+    "CardName": 1693000021,
+    "DescID": 1693000022
+  },
+  {
+    "ID": 3,
+    "Type": 3,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      6
+    ],
+    "CardName": 1693000031,
+    "DescID": 1693000032
+  },
+  {
+    "ID": 4,
+    "Type": 4,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      5
+    ],
+    "CardName": 1693000041,
+    "DescID": 1693000042
+  },
+  {
+    "ID": 5,
+    "Type": 5,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      7
+    ],
+    "CardName": 1693000051,
+    "DescID": 1693000052
+  },
+  {
+    "ID": 6,
+    "Type": 6,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      8
+    ],
+    "CardName": 1693000061,
+    "DescID": 1693000062
+  },
+  {
+    "ID": 7,
+    "Type": 7,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      10
+    ],
+    "CardName": 1693000071,
+    "DescID": 1693000072
+  },
+  {
+    "ID": 8,
+    "Type": 8,
+    "Quality": 4,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      4
+    ],
+    "CardName": 1693000081,
+    "DescID": 1693000082
+  },
+  {
+    "ID": 9,
+    "Type": 9,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "TargetHandType": [
+      12
+    ],
+    "CardName": 1693000091,
+    "DescID": 1693000092
+  }
+]

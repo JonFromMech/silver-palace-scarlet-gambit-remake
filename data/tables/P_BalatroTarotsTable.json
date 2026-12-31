@@ -1,0 +1,200 @@
+[
+  {
+    "ID": 1,
+    "Type": 1,
+    "UseCount": 2,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000011,
+    "DescID": 1692000012,
+    "Param": null
+  },
+  {
+    "ID": 2,
+    "Type": 2,
+    "UseCount": 2,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000021,
+    "DescID": 1692000022,
+    "Param": null
+  },
+  {
+    "ID": 3,
+    "Type": 3,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000031,
+    "DescID": 1692000032,
+    "Param": null
+  },
+  {
+    "ID": 4,
+    "Type": 4,
+    "UseCount": null,
+    "Quality": 3,
+    "BuyPrice": 4,
+    "SellPrice": 3,
+    "CardName": 1692000041,
+    "DescID": 1692000042,
+    "Param": null
+  },
+  {
+    "ID": 5,
+    "Type": 5,
+    "UseCount": 3,
+    "Quality": 3,
+    "BuyPrice": 2,
+    "SellPrice": 1,
+    "CardName": 1692000051,
+    "DescID": 1692000052,
+    "Param": null
+  },
+  {
+    "ID": 6,
+    "Type": 6,
+    "UseCount": 3,
+    "Quality": 3,
+    "BuyPrice": 2,
+    "SellPrice": 1,
+    "CardName": 1692000061,
+    "DescID": 1692000062,
+    "Param": null
+  },
+  {
+    "ID": 7,
+    "Type": 7,
+    "UseCount": 3,
+    "Quality": 3,
+    "BuyPrice": 2,
+    "SellPrice": 1,
+    "CardName": 1692000071,
+    "DescID": 1692000072,
+    "Param": null
+  },
+  {
+    "ID": 8,
+    "Type": 8,
+    "UseCount": 3,
+    "Quality": 3,
+    "BuyPrice": 2,
+    "SellPrice": 1,
+    "CardName": 1692000081,
+    "DescID": 1692000082,
+    "Param": null
+  },
+  {
+    "ID": 9,
+    "Type": 9,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000091,
+    "DescID": 1692000092,
+    "Param": null
+  },
+  {
+    "ID": 10,
+    "Type": 10,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000101,
+    "DescID": 1692000102,
+    "Param": null
+  },
+  {
+    "ID": 11,
+    "Type": 11,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000111,
+    "DescID": 1692000112,
+    "Param": null
+  },
+  {
+    "ID": 12,
+    "Type": 12,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000121,
+    "DescID": 1692000122,
+    "Param": null
+  },
+  {
+    "ID": 13,
+    "Type": 14,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 5,
+    "SellPrice": 2,
+    "CardName": 1692000131,
+    "DescID": 1692000132,
+    "Param": 2
+  },
+  {
+    "ID": 14,
+    "Type": 15,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 6,
+    "SellPrice": 3,
+    "CardName": 1692000141,
+    "DescID": 1692000142,
+    "Param": 3
+  },
+  {
+    "ID": 15,
+    "Type": 16,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 7,
+    "SellPrice": 3,
+    "CardName": 1692000151,
+    "DescID": 1692000152,
+    "Param": 4
+  },
+  {
+    "ID": 16,
+    "Type": 17,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 5,
+    "SellPrice": 2,
+    "CardName": 1692000161,
+    "DescID": 1692000162,
+    "Param": null
+  },
+  {
+    "ID": 17,
+    "Type": 13,
+    "UseCount": 1,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000171,
+    "DescID": 1692000172,
+    "Param": 7
+  },
+  {
+    "ID": 18,
+    "Type": 19,
+    "UseCount": 2,
+    "Quality": 3,
+    "BuyPrice": 3,
+    "SellPrice": 1,
+    "CardName": 1692000181,
+    "DescID": 1692000182,
+    "Param": null
+  }
+]

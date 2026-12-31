@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silver Palace — Scarlet Gambit (Engine Remake)</title>
+  <link rel="stylesheet" href="./src/ui/styles.css" />
+</head>
+<body>
+  <main id="app"></main>
+  <dialog id="hands-dialog">
+    <h3>Poker Hand Levels</h3>
+    <table><thead><tr><th>Hand</th><th>Level</th><th>Chips × Integrity</th><th>Growth</th><th>Lager</th></tr></thead><tbody id="hands-tbody"></tbody></table>
+    <form method="dialog"><button class="sg-btn">Close</button></form>
+  </dialog>
+  <dialog id="deck-dialog">
+    <h3>Draw Pile</h3>
+    <p id="deck-body"></p>
+    <form method="dialog"><button class="sg-btn">Close</button></form>
+  </dialog>
+  <script type="module" src="./src/ui/app.mjs"></script>
+</body>
+</html>
+

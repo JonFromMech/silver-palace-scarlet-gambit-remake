@@ -1,0 +1,50 @@
+[
+  {
+    "ID": 1,
+    "CharacterID": 1504,
+    "Sort": 1,
+    "EffectName": 1691200011,
+    "EffectDesc": 1691200012,
+    "UnlockDesc": null
+  },
+  {
+    "ID": 2,
+    "CharacterID": 1004,
+    "Sort": 2,
+    "EffectName": 1691200021,
+    "EffectDesc": 1691200022,
+    "UnlockDesc": 1690000176
+  },
+  {
+    "ID": 3,
+    "CharacterID": 1006,
+    "Sort": 3,
+    "EffectName": 1691200031,
+    "EffectDesc": 1691200032,
+    "UnlockDesc": 1690000177
+  },
+  {
+    "ID": 4,
+    "CharacterID": 1008,
+    "Sort": 4,
+    "EffectName": 1691200041,
+    "EffectDesc": 1691200042,
+    "UnlockDesc": 1690000178
+  },
+  {
+    "ID": 5,
+    "CharacterID": 1007,
+    "Sort": 5,
+    "EffectName": 1691200051,
+    "EffectDesc": 1691200052,
+    "UnlockDesc": 1690000179
+  },
+  {
+    "ID": 6,
+    "CharacterID": 1502,
+    "Sort": 6,
+    "EffectName": 1691200061,
+    "EffectDesc": 1691200062,
+    "UnlockDesc": 1690000180
+  }
+]

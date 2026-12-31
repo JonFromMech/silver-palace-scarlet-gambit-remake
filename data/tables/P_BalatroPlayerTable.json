@@ -1,0 +1,73 @@
+[
+  {
+    "ID": 1,
+    "Effect": 1,
+    "EffectParam": [
+      "10"
+    ],
+    "IsOpen": true,
+    "PuzzleID": 11114701,
+    "CylinderCameraID": 11114701,
+    "LevelDiff": null,
+    "IntelCenterLevel": null
+  },
+  {
+    "ID": 2,
+    "Effect": 2,
+    "EffectParam": [
+      "1",
+      "1"
+    ],
+    "IsOpen": true,
+    "PuzzleID": 11114702,
+    "CylinderCameraID": 11114701,
+    "LevelDiff": 105,
+    "IntelCenterLevel": null
+  },
+  {
+    "ID": 3,
+    "Effect": 3,
+    "EffectParam": null,
+    "IsOpen": true,
+    "PuzzleID": 11114703,
+    "CylinderCameraID": 11114701,
+    "LevelDiff": 105,
+    "IntelCenterLevel": 4
+  },
+  {
+    "ID": 4,
+    "Effect": 4,
+    "EffectParam": [
+      "1",
+      "1"
+    ],
+    "IsOpen": true,
+    "PuzzleID": 11114704,
+    "CylinderCameraID": 11114701,
+    "LevelDiff": 105,
+    "IntelCenterLevel": 5
+  },
+  {
+    "ID": 5,
+    "Effect": 5,
+    "EffectParam": [
+      "2",
+      "1"
+    ],
+    "IsOpen": true,
+    "PuzzleID": 11114705,
+    "CylinderCameraID": 11114701,
+    "LevelDiff": 105,
+    "IntelCenterLevel": 6
+  },
+  {
+    "ID": 6,
+    "Effect": 6,
+    "EffectParam": null,
+    "IsOpen": true,
+    "PuzzleID": 11114706,
+    "CylinderCameraID": 11114701,
+    "LevelDiff": 105,
+    "IntelCenterLevel": 8
+  }
+]
